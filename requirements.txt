@@ -1,0 +1,16 @@
+# Reproduction environment for
+# "Same Loss, Same Noise, Opposite Schedules".
+#
+# Only four standard scientific-Python packages are required. There are no
+# GPU dependencies and no network downloads (the digits dataset ships with
+# scikit-learn). Install with:  pip install -r requirements.txt
+#
+# Tested with Python 3.14.3 and exactly:
+#   numpy 2.4.3, scipy 1.17.1, scikit-learn 1.8.0, matplotlib 3.10.8
+# Any reasonably recent versions reproduce every reported number; only the last
+# few significant digits of the real-data (MLP) accuracies can vary across
+# BLAS/library versions.
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+matplotlib>=3.6
